@@ -124,9 +124,9 @@ O que o Seu Valdir descobriu é o padrão de projeto **Strategy**.
 ### 🎬 Momento 6 — A moral (~2 min)
 
 #### Slide 11
-- 🖼️ Ícones de cartão de crédito, moedas e QR code + uma lista de barras sendo ordenada (sem texto).
+- 🖼️ Ícones de cartão de crédito, celular e nota de dinheiro + uma lista de barras sendo ordenada (sem texto).
 - 🔤 *(nenhuma)*
-- 🗣️ *"E no software? No checkout de uma loja online, o carrinho é a parafusadeira, e cartão, Pix e boleto são as pontas: todos cumprem o mesmo contrato, 'pagar esse valor'. No Java, quando tu ordena uma lista, passa um Comparator: o algoritmo de ordenação é o mesmo, e o jeito de comparar, por nome ou por preço, é a ponta. E lembram do estacionamento da aula? A ContaEstacionamento era a parafusadeira, o CalculoValor era a base sextavada, e o cálculo por diária ou por quinze minutos eram as pontas. Era Strategy."*
+- 🗣️ *"E no software? No checkout de uma loja online, o carrinho é a parafusadeira, e cartão, Pix pelo celular e dinheiro são as pontas: todos cumprem o mesmo contrato, 'pagar esse valor'. No Java, quando tu ordena uma lista, passa um Comparator: o algoritmo de ordenação é o mesmo, e o jeito de comparar, por nome ou por preço, é a ponta. E lembram do estacionamento da aula? A ContaEstacionamento era a parafusadeira, o CalculoValor era a base sextavada, e o cálculo por diária ou por quinze minutos eram as pontas. Era Strategy."*
 - 🎯 Mostrar que existe no mundo real **e** amarrar com a aula do professor.
 
 #### Slide 12

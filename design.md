@@ -235,7 +235,7 @@ Nenhum texto além de "Strategy". Sem setas, sem legendas, sem marcas.
 
 ```
 Slide 11. Palavra: nenhuma (o slide não tem texto algum).
-Cena em estilo de ícones flat: no centro, um carrinho de compras laranja #F28C28 com um encaixe sextavado na frente. Em volta, três "pontas" em formato de ícone esperando para encaixar: um cartão de crédito, um maço de moedas e um QR code genérico. Na parte de baixo, separado, um ícone de barras verticais sendo reorganizadas da menor para a maior, também com um pequeno encaixe sextavado. Fundo creme, visual limpo.
+Cena em estilo de ícones flat: no centro, um carrinho de compras laranja #F28C28 com um encaixe sextavado na frente. Em volta, três "pontas" em formato de ícone esperando para encaixar: um cartão de crédito liso, um celular com a tela em branco e uma nota de dinheiro lisa (sem números nem desenhos). Na parte de baixo, separado, um ícone de barras verticais sendo reorganizadas da menor para a maior, também com um pequeno encaixe sextavado. Fundo creme, visual limpo.
 Nenhum texto, nenhum número no cartão, nenhum logo de banco ou de meio de pagamento (nada de logo do Pix, Visa ou Mastercard).
 ```
 - **Conferir:** número no cartão e logos de bandeira aparecem com frequência — remover.
