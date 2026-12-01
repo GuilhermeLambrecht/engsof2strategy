@@ -263,11 +263,11 @@ Nenhum texto além de "Quando?". Sem números ou marcas na balança.
 Slide 13. Este é o slide de créditos, o ÚNICO que pode ter texto.
 Layout: fundo creme #F5EFE6. À direita, o Seu Valdir (mesmo personagem) acenando, segurando a parafusadeira laranja. À esquerda, em azul petróleo #1F3A5F, fonte sans-serif bold condensada:
 - Título: "Obrigado!"
-- Nomes: [NOME 1] · [NOME 2] · [NOME 3]
-- Link do repositório: [LINK DO GITHUB]
+- Nome: Guilherme Lambrecht
+- Link do repositório: github.com/GuilhermeLambrecht/engsof2strategy
 Visual limpo, bem legível.
 ```
-- **Conferir:** trocar os `[NOMES]` e o `[LINK]` antes de gerar.
+- **Conferir:** nome e link escritos certinho, sem erro de letra (IA às vezes troca letras em texto).
 
 ---
 

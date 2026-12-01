@@ -25,7 +25,7 @@
 
 **Peso:** vale o mesmo que uma prova.
 
-**Tamanho do grupo:** ainda não confirmado. Regra do professor: 1 pessoa = 1 padrão; 2 pessoas = 2 padrões da mesma categoria; 3 pessoas = 3 padrões da mesma categoria. Se o grupo crescer, os outros padrões têm que ser **comportamentais** também (ex.: State, Template Method, Command, Observer).
+**Tamanho do grupo:** **individual** (confirmado em 30/11/2026) — 1 pessoa = 1 padrão, só o Strategy.
 
 ### A história precisa passar por 6 momentos, nesta ordem
 1. **Personagem e cenário** — quem é, onde está, o que quer. Nada de software.
@@ -75,7 +75,7 @@ Entendimento do padrão (inclui responder perguntas com segurança) · qualidade
 | `CONTEXTO.md` | Este arquivo. Contexto para o agente. | ✅ pronto |
 | `historia.md` | História completa, roteiro slide a slide com as falas, tabela de ligação, sem/com padrão, prós e contras, perguntas prováveis. Material de **estudo** do aluno. | ✅ pronto (revisar) |
 | `design.md` | Prompts padronizados para gerar cada slide no Claude Design + identidade visual fixa + tabela de controle das fontes das imagens. | ✅ pronto |
-| `README.md` | Entrega oficial para o professor. | ⏳ **falta fazer** |
+| `README.md` | Entrega oficial para o professor. | ✅ pronto (conferir data das imagens) |
 | `slides/` (sugestão) | Colocar aqui o PDF final dos slides. | ⏳ falta |
 
 Os PDFs do professor (aula e enunciado) estão na pasta de cima (`../`), fora do repositório, de propósito — não precisam ir para o git.
@@ -87,9 +87,8 @@ Os PDFs do professor (aula e enunciado) estão na pasta de cima (`../`), fora do
 - [ ] Conferir cada slide contra a regra de texto (nenhuma marca, letreiro ou texto escondido na imagem).
 - [ ] Preencher a tabela de **fontes das imagens** no `design.md` (ferramenta usada + data).
 - [ ] Exportar os slides em **PDF** e colocar em `slides/`.
-- [ ] Escrever o **README.md** final (ver seção 6).
+- [x] Escrever o **README.md** final (ver seção 6).
 - [ ] Ensaiar em voz alta 3 vezes com cronômetro (meta: ~10 a 12 min).
-- [ ] Se for grupo: dividir as falas e escolher os outros padrões comportamentais.
 - [ ] Subir no git e entregar o link.
 
 ## 6. Como o README.md final deve ser (quando o aluno pedir)
